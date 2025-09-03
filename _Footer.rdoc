@@ -11,5 +11,11 @@ Dit zijn handige bronnen van HTML wat ik nodig zou kunnen hebben om te leren en 
 -HTML elements reference
 -HTML semantics @ YouTube
 
+Studievragen:
+-wat is javascript?
+-Voor wat gebruik je javascript?
+-Wat staat er altijd in de head van een HTML pagina en leg de elementen uit?
+
+
 
 
