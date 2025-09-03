@@ -4,7 +4,7 @@ Een breakdown schets maken is handig, want zo kan je zien wat je moet doen als j
 Je moet er op letten dat het correct is met wat je wilt bereiken, maar het is een schets dus nog niet definitief wat het zal worden. 
 
 Het verschil tussen button en link:
--Een button is interactief je klikt er op en er verschijnt iets anders, maar het stuurt je niet naar een andere website en bij een link is dat wel het geval.
+-Een button is interactief je klikt er op en er verschijnt iets anders, maar het stuurt je niet naar een andere website en bij een link (a) is dat wel het geval.
 
 Dit zijn handige bronnen van HTML wat ik nodig zou kunnen hebben om te leren en te onderzoeken:
 -Getting started with HTML, what is HTML?
